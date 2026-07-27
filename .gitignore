@@ -1,0 +1,6 @@
+﻿node_modules/
+.next/
+db-server/
+.env
+pnpm-lock.yaml
+yarn-error.log
